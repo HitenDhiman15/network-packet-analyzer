@@ -21,5 +21,7 @@ A lightweight network packet analyzer built with Python and Scapy for inspecting
 
 ## Installation
 
+Install the required dependency using:
+
 ```bash
 python -m pip install -r requirements.txt
